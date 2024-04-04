@@ -1,0 +1,3 @@
+Welcome to the wiki of **Mieter und Vermieter**!
+
+This software is a **playground project** to experiment with moden architecture and domain-driven design. The **scope** is currently limited to the very basics of property management and ancillary cost settlement. More to come...
